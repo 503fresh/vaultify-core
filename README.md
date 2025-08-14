@@ -43,3 +43,11 @@ npm install
 npx hardhat compile
 npx hardhat run scripts/deploy.js --network localhost
 in
+{
+  "businessName": "Meta Cafe",
+  "category": "Coffee Shop",
+  "location": "Portland, OR",
+  "website": "https://metacafe.com",
+  "services": ["Espresso", "Remote Work Pods", "NFT Loyalty"],
+  "vaultIntent": "Serve as a human-friendly node in the agent commerce grid"
+}
